@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe ITIL® 4 - Edgar Gonzales & Jean Suyo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;900&display=swap');
+        body { font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-1 { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .gradient-2 { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); }
+        .gradient-3 { background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%); }
+        .gradient-4 { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
+        .gradient-5 { background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%); }
+        .gradient-6 { background: linear-gradient(135deg, #450a0a 0%, #dc2626 100%); }
+        section { min-height: 100vh; padding: 6rem 1.5rem; display: flex; flex-direction: column; justify-content: center; }
+        .content-card { background: rgba(0, 0, 0, 0.3); padding: 2rem; border-radius: 1.5rem; border: 1px solid rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body class="text-slate-100">
+
+    <nav class="fixed top-0 w-full z-50 glass py-3 px-6 flex justify-between items-center">
+        <img src="https://ucontinental.edu.pe/wp-content/uploads/2021/08/logo-continental-header.png" alt="Logo UC" class="h-8 brightness-0 invert">
+        <div class="hidden lg:flex gap-6 text-[10px] font-bold uppercase tracking-widest">
+            <a href="#p1" class="hover:text-orange-400 transition">Introducción</a>
+            <a href="#p2" class="hover:text-orange-400 transition">Importancia</a>
+            <a href="#p3" class="hover:text-orange-400 transition">Metodologías</a>
+            <a href="#p4" class="hover:text-orange-400 transition">Conceptos</a>
+            <a href="#p5" class="hover:text-orange-400 transition">Modelo ITIL</a>
+            <a href="#p6" class="hover:text-orange-400 transition">Conclusión</a>
+        </div>
+    </nav>
+
+    <section id="p1" class="gradient-1">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-black mb-8 leading-tight">Gestión de Servicios de Tecnologías de la Información <span class="text-orange-500">(ITIL® 4)</span></h1>
+            <div class="content-card text-left mb-8">
+                <h2 class="text-2xl font-bold text-orange-400 mb-4">Introducción general </h2>
+                <p class="mb-4 text-lg leading-relaxed italic">"Hablar de Gestión de Servicios de TI es, en el fondo, hablar de cómo las organizaciones logran que la tecnología realmente sirva a las personas." </p>
+                <p class="mb-4">No se trata solo de servidores, aplicaciones o redes; se trata de valor, de confianza y de resultados. A lo largo de mi experiencia revisando y aplicando los principios de ITIL versión 4, he confirmado algo que el propio marco enfatiza desde sus primeras páginas: la TI solo tiene sentido cuando está alineada con el negocio y con las necesidades reales de los usuarios.</p>
+                <p>Este informe desarrolla los conceptos fundamentales de ITIL 4, tomando como base el libro Fundamentos de ITIL versión 4, pero presentados con un lenguaje cercano, natural y reflexivo, como si estuviéramos conversando en una mesa de trabajo después de una jornada intensa.</p>
+            </div>
+            <div class="text-sm opacity-60 uppercase tracking-widest">
+                <p>Autor: Edgar Alfredo Gonzales Huisa | Docente: Jean Pablo Suyo Rojas</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="p2" class="gradient-2">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-black mb-8 uppercase tracking-tighter">1. Importancia de la Gestión de Servicios de TI </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="content-card">
+                    <h3 class="text-xl font-bold text-blue-300 mb-4">a. Resumen descriptivo </h3>
+                    <p class="mb-4">La gestión de servicios de TI surge como respuesta a una pregunta aparentemente simple, pero profundamente estratégica: ¿cómo puede la tecnología generar valor de manera constante y confiable? ITIL 4 plantea que la TI ya no es un área de soporte aislada, sino un socio clave del negocio.</p>
+                    <p class="mb-4">En el contexto actual —marcado por la transformación digital, la automatización y clientes cada vez más exigentes— gestionar servicios de TI es como dirigir una orquesta: cada instrumento (personas, procesos, tecnología y proveedores) debe entrar en el momento justo para que la música tenga sentido. Cuando esto no ocurre, el resultado es ruido, reprocesos y frustración.</p>
+                    <p class="font-bold mb-2">La gestión de servicios permite: </p>
+                    <ul class="list-disc ml-6 space-y-1 mb-4">
+                        <li>Alinear la TI con los objetivos estratégicos.</li>
+                        <li>Reducir riesgos y fallas operativas.</li>
+                        <li>Mejorar la experiencia del usuario.</li>
+                        <li>Facilitar la mejora continua.</li>
+                    </ul>
+                    <p class="text-sm border-l-4 border-blue-400 pl-4 italic">Recuerdo un proyecto donde el área de TI era vista como un “mal necesario”. Bastó ordenar los servicios, definir acuerdos claros y medir el valor entregado para que esa percepción cambiara por completo. Ahí entendí por qué ITIL insiste tanto en el concepto de valor.</p>
+                </div>
+                <div class="content-card flex flex-col justify-center text-center">
+                    <h3 class="text-xl font-bold text-blue-300 mb-6">b. Organizador gráfico: Rueda de atributos </h3>
+                    <div class="relative w-64 h-64 mx-auto border-2 border-dashed border-white/20 rounded-full flex items-center justify-center">
+                        <div class="bg-blue-600 p-4 rounded-full font-bold text-xs z-10">GESTIÓN DE SERVICIOS</div>
+                        <div class="absolute -top-4 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Generación de valor </div>
+                        <div class="absolute top-1/4 -right-12 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Alineación negocio–TI </div>
+                        <div class="absolute bottom-1/4 -right-12 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Enfoque en cliente </div>
+                        <div class="absolute -bottom-4 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Eficiencia operativa </div>
+                        <div class="absolute bottom-1/4 -left-12 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Reducción de riesgos </div>
+                        <div class="absolute top-1/4 -left-12 px-3 py-1 bg-white/10 rounded-lg text-[10px]">Mejora continua </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="p3" class="gradient-3">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-black mb-8 uppercase tracking-tighter">2. Enfoques metodológicos para la Gestión de Servicios </h2>
+            <div class="content-card mb-8">
+                <h3 class="text-xl font-bold text-purple-300 mb-4">a. Resumen descriptivo </h3>
+                <p class="mb-4 text-lg">ITIL 4 no camina solo. Se apoya y convive con normas, estándares y mejores prácticas que enriquecen la gestión de servicios. Aquí no existe una receta única; más bien, hablamos de un ecosistema metodológico flexible.</p>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-white/5 p-4 rounded-xl">
+                        <p><strong>ITIL 4:</strong> marco de mejores prácticas centrado en la co-creación de valor.</p>
+                        <p><strong>ISO/IEC 20000:</strong> norma certificable que define requisitos formales.</p>
+                        <p><strong>COBIT:</strong> enfoque orientado al gobierno de TI y control.</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-xl">
+                        <p><strong>Lean y Agile:</strong> filosofías que aportan agilidad y eliminación de desperdicios.</p>
+                        <p><strong>DevOps:</strong> integración cultural y técnica entre desarrollo y operaciones.</p>
+                    </div>
+                </div>
+                <p class="mt-4 italic">ITIL 4, a diferencia de versiones anteriores, abraza estos enfoques sin conflicto. Es como un idioma común que permite que todos se entiendan.</p>
+            </div>
+            <div class="content-card">
+                <h3 class="text-xl font-bold text-purple-300 mb-6 text-center">b. Organizador gráfico: Rueda de atributos </h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="px-6 py-2 bg-purple-600 rounded-full font-bold">ITIL 4 </span>
+                    <span class="px-6 py-2 bg-white/10 rounded-full">ISO/IEC 20000 </span>
+                    <span class="px-6 py-2 bg-white/10 rounded-full">COBIT </span>
+                    <span class="px-6 py-2 bg-white/10 rounded-full">Agile / Scrum [cite: 52]</span>
+                    <span class="px-6 py-2 bg-white/10 rounded-full">DevOps </span>
+                    <span class="px-6 py-2 bg-white/10 rounded-full">Lean </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="p4" class="gradient-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-black mb-8 uppercase tracking-tighter">3. Conceptos clave de la Gestión de Servicios </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="content-card">
+                    <h3 class="text-xl font-bold text-emerald-300 mb-4">a. Resumen descriptivo </h3>
+                    <p class="mb-4 italic">ITIL 4 introduce conceptos que, aunque parecen simples, cambian la forma de pensar la TI: </p>
+                    <ul class="space-y-4">
+                        <li><strong>Servicio:</strong> medio para facilitar la creación de valor sin que el cliente gestione costos y riesgos específicos.</li>
+                        <li><strong>Valor:</strong> percepción de beneficios, utilidad e importancia.</li>
+                        <li><strong>Co-creación de valor:</strong> el proveedor y el consumidor participan activamente.</li>
+                        <li><strong>Resultados, costos y riesgos:</strong> el equilibrio permanente que define el valor.</li>
+                    </ul>
+                    <p class="mt-4 border-t border-white/10 pt-4 opacity-80">Este enfoque reconoce algo muy humano: el valor no se impone, se percibe. Un servicio técnicamente perfecto puede fracasar si no resuelve lo que el usuario realmente necesita.</p>
+                </div>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold text-emerald-300 mb-6 text-center">b. Organizador gráfico: Rueda de atributos </h3>
+                    <div class="grid grid-cols-2 gap-4 text-center">
+                        <div class="p-4 bg-emerald-800/50 rounded-xl">Valor </div>
+                        <div class="p-4 bg-white/10 rounded-xl">Resultados </div>
+                        <div class="p-4 bg-white/10 rounded-xl">Riesgos </div>
+                        <div class="p-4 bg-white/10 rounded-xl">Costos </div>
+                        <div class="p-4 bg-white/10 rounded-xl">Experiencia del usuario </div>
+                        <div class="p-4 bg-white/10 rounded-xl">Co-creación </div>
+                    </div>
+                    <p class="mt-6 text-center text-sm italic opacity-70">Cada atributo influye en los demás, formando un equilibrio dinámico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="p5" class="gradient-5">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-black mb-8 uppercase tracking-tighter">4. El Modelo ITIL 4 </h2>
+            <div class="content-card mb-8">
+                <h3 class="text-xl font-bold text-orange-200 mb-4">a. Resumen descriptivo </h3>
+                <p class="mb-4">El modelo ITIL 4 se estructura alrededor del <strong>Sistema de Valor del Servicio (SVS)</strong>, que describe cómo los componentes y actividades de una organización trabajan juntos para facilitar la creación de valor.</p>
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <span class="px-4 py-2 bg-orange-700 rounded-lg">Principios guía </span>
+                    <span class="px-4 py-2 bg-orange-700 rounded-lg">Gobierno </span>
+                    <span class="px-4 py-2 bg-orange-700 rounded-lg">Cadena de valor del servicio </span>
+                    <span class="px-4 py-2 bg-orange-700 rounded-lg">Prácticas </span>
+                    <span class="px-4 py-2 bg-orange-700 rounded-lg">Mejora continua </span>
+                </div>
+                <p class="italic">A diferencia de modelos rígidos, ITIL 4 se siente vivo, adaptable. Es como un mapa que no impone un único camino, sino que ofrece rutas según el contexto.</p>
+            </div>
+            <div class="content-card">
+                <h3 class="text-xl font-bold text-orange-200 mb-6">b. Organizador gráfico: Línea de tiempo del modelo ITIL </h3>
+                <div class="space-y-6 relative border-l border-white/20 pl-6 ml-4">
+                    <div>
+                        <span class="absolute -left-1.5 w-3 h-3 bg-white rounded-full"></span>
+                        <p class="font-bold">ITIL v1 (años 80):</p> <p class="text-sm opacity-80">enfoque técnico en infraestructura.</p>
+                    </div>
+                    <div>
+                        <span class="absolute -left-1.5 w-3 h-3 bg-white rounded-full"></span>
+                        <p class="font-bold">ITIL v2 (2000):</p> <p class="text-sm opacity-80">orientación a procesos.</p>
+                    </div>
+                    <div>
+                        <span class="absolute -left-1.5 w-3 h-3 bg-white rounded-full"></span>
+                        <p class="font-bold">ITIL v3 (2007–2011):</p> <p class="text-sm opacity-80">ciclo de vida del servicio.</p>
+                    </div>
+                    <div class="p-4 bg-orange-600 rounded-xl">
+                        <span class="absolute -left-1.5 w-3 h-3 bg-orange-400 rounded-full"></span>
+                        <p class="font-bold">ITIL 4 (2019):</p> <p class="text-sm font-bold">enfoque holístico, valor, agilidad y co-creación.</p>
+                    </div>
+                </div>
+                <p class="mt-4 text-xs text-center opacity-60">Esta evolución muestra cómo ITIL ha madurado junto con las organizaciones y la tecnología.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="p6" class="gradient-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-5xl font-black mb-12 uppercase tracking-tight italic">Conclusión </h2>
+            <div class="content-card text-center py-16">
+                <p class="text-2xl md:text-3xl font-light leading-relaxed mb-8">
+                    "La gestión de servicios de TI, vista desde ITIL 4, no es un conjunto de reglas frías. Es una filosofía de trabajo que pone a las personas, el valor y la mejora continua en el centro." 
+                </p>
+                <div class="h-1 w-24 bg-white/20 mx-auto mb-8"></div>
+                <p class="text-xl italic text-orange-200">
+                    Al final del día, gestionar servicios de TI es un acto profundamente humano: escuchar, adaptar y mejorar. Y quizá esa sea la razón por la que ITIL 4 sigue siendo tan relevante hoy.
+                </p>
+            </div>
+            <footer class="mt-12 opacity-40 text-xs tracking-[0.4em] uppercase">
+                Edgar Alfredo Gonzales Huisa | Docente Jean Pablo Suyo Rojas | UC 2024
+            </footer>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
